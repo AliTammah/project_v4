@@ -1,0 +1,16 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/ElectronicsStore.WebAPI/uploads/README.7cc5fuqxtn.md">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\README.md'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"7cc5fuqxtn"},{"Name":"integrity","Value":"sha256-t1TateY/Yy9Cfn9sV3YjQ5oXyeV0KBTsUHItx9pr0iM="},{"Name":"label","Value":"_content/ElectronicsStore.WebAPI/uploads/README.md"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"2064"},{"Name":"Content-Type","Value":"text/markdown"},{"Name":"ETag","Value":"\u0022t1TateY/Yy9Cfn9sV3YjQ5oXyeV0KBTsUHItx9pr0iM=\u0022"},{"Name":"Last-Modified","Value":"Wed, 03 Sep 2025 22:47:50 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ElectronicsStore.WebAPI/uploads/README.md">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\README.md'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-t1TateY/Yy9Cfn9sV3YjQ5oXyeV0KBTsUHItx9pr0iM="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"2064"},{"Name":"Content-Type","Value":"text/markdown"},{"Name":"ETag","Value":"\u0022t1TateY/Yy9Cfn9sV3YjQ5oXyeV0KBTsUHItx9pr0iM=\u0022"},{"Name":"Last-Modified","Value":"Wed, 03 Sep 2025 22:47:50 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

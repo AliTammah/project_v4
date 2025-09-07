@@ -1,0 +1,29 @@
+{
+  "Files": [
+    {
+      "Id": "F:\\علوم حاسوب\\مستوى ثالث\\ترم اول\\المشاريع والتكاليف\\project_v4\\Backend\\ElectronicsStore.WebAPI\\wwwroot\\uploads\\README.md",
+      "PackagePath": "staticwebassets\\uploads\\README.md"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.ElectronicsStore.WebAPI.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.ElectronicsStore.WebAPI.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.ElectronicsStore.WebAPI.props",
+      "PackagePath": "build\\ElectronicsStore.WebAPI.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.ElectronicsStore.WebAPI.props",
+      "PackagePath": "buildMultiTargeting\\ElectronicsStore.WebAPI.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.ElectronicsStore.WebAPI.props",
+      "PackagePath": "buildTransitive\\ElectronicsStore.WebAPI.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

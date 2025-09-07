@@ -1,0 +1,88 @@
+{
+  "pages": [
+    {
+      "name": "01 – Auth (Login)",
+      "frames": [
+        {
+          "name": "Login – Desktop",
+          "size": { "width": 1440, "height": 1024 },
+          "rtl": true,
+          "sections": [
+            {
+              "type": "header",
+              "content": "مرحبا بك – تسجيل الدخول",
+              "subtitle": "يرجى إدخال بيانات الدخول للوصول للنظام"
+            },
+            {
+              "type": "form",
+              "fields": [
+                { "label": "اسم المستخدم", "placeholder": "ادخل اسم المستخدم" },
+                { "label": "كلمة المرور", "placeholder": "••••••••", "withToggle": true },
+                { "label": "تذكرني", "type": "checkbox" }
+              ],
+              "actions": [
+                { "label": "تسجيل الدخول", "variant": "primary" }
+              ],
+              "links": [
+                { "label": "نسيت كلمة المرور؟", "variant": "ghost" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "02 – Dashboard",
+      "frames": [
+        {
+          "name": "Dashboard – Desktop",
+          "size": { "width": 1440, "height": 1024 },
+          "rtl": true,
+          "sections": [
+            {
+              "type": "stats",
+              "cards": [
+                { "title": "إجمالي المبيعات", "value": "12,450 ر.س", "trend": "+8%" },
+                { "title": "إجمالي المشتريات", "value": "8,210 ر.س", "trend": "+2%" },
+                { "title": "المصروفات", "value": "2,340 ر.س", "trend": "-1%" },
+                { "title": "عدد المنتجات", "value": "1,248", "trend": "+4%" }
+              ]
+            },
+            {
+              "type": "charts",
+              "items": [
+                { "title": "المبيعات اليومية", "variant": "area" },
+                { "title": "أفضل المنتجات مبيعًا", "variant": "bar" }
+              ]
+            },
+            {
+              "type": "quick-links",
+              "links": [
+                { "title": "إنشاء فاتورة بيع", "icon": "receipt" },
+                { "title": "إضافة منتج", "icon": "plus" },
+                { "title": "رفع ملف مشتريات", "icon": "upload" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "03 – Components (UI Kit)",
+      "frames": [
+        { "name": "Buttons", "size": { "width": 1440, "height": 400 } },
+        { "name": "Inputs", "size": { "width": 1440, "height": 400 } },
+        { "name": "Cards", "size": { "width": 1440, "height": 400 } },
+        { "name": "Table", "size": { "width": 1440, "height": 600 } }
+      ]
+    },
+    {
+      "name": "99 – Style Guide (Tokens)",
+      "frames": [
+        { "name": "Colors", "size": { "width": 1440, "height": 600 } },
+        { "name": "Typography", "size": { "width": 1440, "height": 400 } },
+        { "name": "Shadows", "size": { "width": 1440, "height": 300 } }
+      ]
+    }
+  ]
+}
